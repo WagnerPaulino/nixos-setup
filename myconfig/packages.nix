@@ -8,6 +8,10 @@
     ./waydroid-config.nix
   ];
 
+  nixpkgs.config.permittedInsecurePackages = [
+    "idea-oss-2025.3.4"
+  ];
+
 
   # Allow unfree software (like VS Code or Discord)
   nixpkgs.config.allowUnfree = true;
